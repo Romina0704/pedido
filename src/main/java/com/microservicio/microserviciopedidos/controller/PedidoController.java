@@ -50,6 +50,6 @@ public class PedidoController {
     @PostMapping("/eliminar/{id}")
     public String eliminarPedido(@PathVariable Long id) {
         pedidoService.eliminarPedido(id);
-        return "pedidos";
+        return "redirect:/pedidos";
     }
 }
